@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centrar elementos con Flebox</title>
+    <style type="text/css">
+        * {margin: 0;}
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url(
+            'https://cdn.logitravel.com/wsimgresize/resize/crop/450/320///cdn.logitravel.com/cloudcontent/fotos/tours/destinations/1920_375/62.jpg?jpegQuality=85');
+            background-size: 100% 100%;
+            height: 300px; width: 100%;
+        }
+        section#sec1 {
+            display: flex; justify-content: center;align-items: 
+            center;
+            height: 100px;
+            background-color: antiquewhite;
+        }
+           section#sec2 {
+            display: flex; justify-content: center;align-items: 
+            center;
+            height: 200px;
+            background-color: lightblue;
+        }
+        section#sec2 img {
+            width: 40%; height: 100%; border-radius: 30px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div style="text-align: center; color: purple;">
+            <h1>Visite La Mancha</h1>
+            <h2>Tierra de Quijotes</h2>
+        </div>
+    </header>
+    <section id="sec1">
+        <p style="font-style: italic;">
+            Una experiencia inolvidable en las lagunas de Villafranca de los Caballeros.
+        </p>
+    </section>
+    <section id="sec2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6S1ki8lg_ck9h12JN3KcYQJW6rhG9keYDLg&s" alt="Lagunas de Villafranca">
+    </section>
+    
+</body>
+</html>
